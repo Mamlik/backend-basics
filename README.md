@@ -1,10 +1,13 @@
-# Backend Basics
-Учебный проект для знакомства со структурой Python-проекта.
+# Учёт заказов кофейни
 
-## Требования
 Python 3.12
 
-## Запуск
 ```bash
-python main.py
+python3.12 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env
+uvicorn main:app
 ```
+
+[Swagger UI](http://127.0.0.1:8000/docs)
