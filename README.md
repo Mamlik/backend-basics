@@ -7,7 +7,7 @@ python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env
-uvicorn main:app
+fastapi dev app/main.py
 ```
 
 [Swagger UI](http://127.0.0.1:8000/docs)
