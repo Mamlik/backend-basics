@@ -1,13 +1,15 @@
-# Учёт заказов кофейни
+# Заказы и баланс пользователя
 
-Python 3.12
+Python 3.12, PostgreSQL. Для проверки нужна отдельная пустая база.
 
 ```bash
 python3.12 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env
-fastapi dev app/main.py
+createdb orders
+export DATABASE_URL=postgresql+psycopg:///orders
+alembic upgrade head
+python -m pytest -qs
 ```
 
-[Swagger UI](http://127.0.0.1:8000/docs)
+[Миграции, замеры и ревью](REPORT.md)
